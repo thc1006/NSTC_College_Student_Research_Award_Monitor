@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+
+# 執行時產物（個人狀態，不進 repo）
+monitor_poll.log
+UPDATE_DETECTED.json
+nstc_award_state.json
+
+# Playwright MCP 除錯輸出
+.playwright-mcp/
+
+# 開發者本機筆記，不進公開 repo
+CLAUDE.md
+
+# 雜項
+.DS_Store
+.ipynb_checkpoints/
+.env
